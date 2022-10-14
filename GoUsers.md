@@ -27,6 +27,6 @@ Phone
 * [The Best Sports Betting Malaysia](https://www.k138play.com/en-MY/Home)
 * [Top Online Platform for Sports betting Malaysia](https://www.k138play.com/en-MY/Home)
 * [Malaysia Casino App](https://k138app.com/)
-* [Malaysia Casino App](https://k138app.com/)
-* [Malaysia Casino App](https://k138app.com/)
+* [Malaysia Online Casino Guide](https://k138blog.com/)
+* [Faq Online Casino Malaysia](https://k138blog.com/info/en-MY/FAQAccount.html)
 
